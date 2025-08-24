@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSS Layouts & Responsive Web Design Week 4</title>
+  <link rel="stylesheet" href="Styles/styles.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <h1>My Responsive Web Page</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Layout (Grid) -->
+  <main class="grid-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Sidebar</h2>
+      <p>This is the sidebar content. On smaller screens, it will stack below the main content.</p>
+    </aside>
+
+    <!-- Content -->
+    <section class="content">
+      <h2>Main Content</h2>
+      <p>
+        This is the main content area. It uses CSS Grid for layout. Resize the window to see how the layout changes across devices.
+      </p>
+
+      <!-- Cards (Flexbox) -->
+      <div class="cards">
+        <div class="card">
+          <h3>Card One</h3>
+          <p>Flexbox makes aligning and spacing these cards easy.</p>
+        </div>
+        <div class="card">
+          <h3>Card Two</h3>
+          <p>On smaller screens, these cards stack vertically.</p>
+        </div>
+        <div class="card">
+          <h3>Card Three</h3>
+          <p>Responsive design ensures content looks good everywhere.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 My Web Page | Built with Flexbox & Grid</p>
+  </footer>
+</body>
+</html>
